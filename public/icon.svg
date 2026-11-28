@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0B0F19"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="#131A2A" stroke="#334155" stroke-width="4" stroke-opacity="0.45"/>
+  <!-- 3x3 stylized prism block cluster -->
+  <!-- Top-left L-piece (Cyan) -->
+  <rect x="86" y="86" width="104" height="104" rx="22" fill="#06B6D4"/>
+  <rect x="94" y="94" width="88" height="44" rx="14" fill="#67E8F9" fill-opacity="0.35"/>
+  <rect x="204" y="86" width="104" height="104" rx="22" fill="#06B6D4"/>
+  <rect x="212" y="94" width="88" height="44" rx="14" fill="#67E8F9" fill-opacity="0.35"/>
+  <rect x="86" y="204" width="104" height="104" rx="22" fill="#06B6D4"/>
+  <rect x="94" y="212" width="88" height="44" rx="14" fill="#67E8F9" fill-opacity="0.35"/>
+  <!-- Top-right block (Amber) -->
+  <rect x="322" y="86" width="104" height="104" rx="22" fill="#F59E0B"/>
+  <rect x="330" y="94" width="88" height="44" rx="14" fill="#FDE68A" fill-opacity="0.4"/>
+  <!-- Center-right vertical bar (Violet) -->
+  <rect x="322" y="204" width="104" height="104" rx="22" fill="#8B5CF6"/>
+  <rect x="330" y="212" width="88" height="44" rx="14" fill="#DDD6FE" fill-opacity="0.35"/>
+  <rect x="322" y="322" width="104" height="104" rx="22" fill="#8B5CF6"/>
+  <rect x="330" y="330" width="88" height="44" rx="14" fill="#DDD6FE" fill-opacity="0.35"/>
+  <!-- Bottom-left/center horizontal bar (Emerald) -->
+  <rect x="86" y="322" width="104" height="104" rx="22" fill="#10B981"/>
+  <rect x="94" y="330" width="88" height="44" rx="14" fill="#6EE7B7" fill-opacity="0.35"/>
+  <rect x="204" y="322" width="104" height="104" rx="22" fill="#10B981"/>
+  <rect x="212" y="330" width="88" height="44" rx="14" fill="#6EE7B7" fill-opacity="0.35"/>
+  <!-- Center jewel (Rose) -->
+  <rect x="204" y="204" width="104" height="104" rx="22" fill="#F43F5E"/>
+  <rect x="212" y="212" width="88" height="44" rx="14" fill="#FDA4AF" fill-opacity="0.4"/>
+</svg>

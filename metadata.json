@@ -1,0 +1,6 @@
+{
+  "name": "PrismGrid — Block Puzzle",
+  "description": "An addictive dark-mode 8x8 glowing grid block puzzle game designed for touchscreens and offline PWA play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

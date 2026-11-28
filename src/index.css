@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: #0b0f19;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-score {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes cell-pop {
+  0% {
+    transform: scale(0.76);
+    opacity: 0.7;
+  }
+  65% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes cell-clear {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+    filter: brightness(1.4);
+  }
+  45% {
+    transform: scale(1.12);
+    opacity: 0.9;
+    filter: brightness(1.75);
+  }
+  100% {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+}
+
+@keyframes board-jolt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  20% {
+    transform: translate3d(-3px, 2px, 0);
+  }
+  45% {
+    transform: translate3d(3px, -2px, 0);
+  }
+  70% {
+    transform: translate3d(-2px, -1px, 0);
+  }
+  85% {
+    transform: translate3d(2px, 1px, 0);
+  }
+}
+
+@keyframes line-pulse {
+  0%, 100% {
+    filter: brightness(1.15);
+  }
+  50% {
+    filter: brightness(1.42);
+  }
+}
+
+.animate-cell-pop {
+  animation: cell-pop 170ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-cell-clear {
+  animation: cell-clear 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-board-jolt {
+  animation: board-jolt 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-line-pulse {
+  animation: line-pulse 680ms ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cell-pop,
+  .animate-cell-clear,
+  .animate-board-jolt,
+  .animate-line-pulse {
+    animation: none !important;
+  }
+}

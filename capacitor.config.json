@@ -1,0 +1,14 @@
+{
+  "appId": "com.prismgrid.blockpuzzle",
+  "appName": "PrismGrid",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0B0F19",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
